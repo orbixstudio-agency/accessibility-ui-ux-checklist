@@ -90,3 +90,11 @@ Maintained by an SEO Expert at Orbix Studio. This checklist is shared as a gener
 ## Contributing
 
 Corrections and additions are welcome via issues or pull requests. Please cite the relevant WCAG success criterion where you can, and keep examples generic rather than copying client work.
+
+## 8. Status messages and dynamic updates
+
+- [ ] Success, error and progress messages are announced to assistive technology (for example with a live region) without moving focus unexpectedly.
+- [ ] Loading states say what is loading, and controls that are temporarily unavailable explain why or become available again when loading finishes.
+- [ ] Toasts and banners stay long enough to read, can be dismissed by keyboard, and are not the only place important information appears.
+- [ ] When content updates in place (filters, carts, search results), the change in results is announced in words, not only shown visually.
+
