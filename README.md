@@ -98,3 +98,10 @@ Corrections and additions are welcome via issues or pull requests. Please cite t
 - [ ] Toasts and banners stay long enough to read, can be dismissed by keyboard, and are not the only place important information appears.
 - [ ] When content updates in place (filters, carts, search results), the change in results is announced in words, not only shown visually.
 
+
+## 9. Data tables and charts
+
+- [ ] Data tables use real header cells with scope, so a screen reader can announce which column and row a value belongs to.
+- [ ] Charts have a short text summary of the main trend, plus the underlying numbers in a table or list when the exact values matter.
+- [ ] Series in a chart are told apart by more than colour alone — labels, patterns or line styles also differ.
+- [ ] Sorting and filtering controls in a table say which column is sorted, in which direction, and how many rows are now shown.
